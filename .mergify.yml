@@ -6,3 +6,12 @@ queue_rules:
     queue_conditions:
       - check-success=slow-ci
     merge_method: merge
+
+pull_request_rules:
+  - name: desk notes
+    conditions:
+      - author=devilkabaap-hun
+    actions:
+      label:
+        add:
+          - k7fq2m9x
